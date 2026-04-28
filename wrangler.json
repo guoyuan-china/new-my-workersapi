@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "new-my-workersapi",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "2e63e55c-7d5f-4911-abf8-f40409dea875",
+			"database_name": "test-db"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
