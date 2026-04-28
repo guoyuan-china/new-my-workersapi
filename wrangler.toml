@@ -1,0 +1,11 @@
+name = "d1database"
+compatibility_date = "2026-04-28"
+
+account_id = "eba4912bbad5cffbfbe774362e11ed32"
+
+
+
+[[d1_databases]]
+binding = "DB"
+database_name = "test-db"
+database_id = "2e63e55c-7d5f-4911-abf8-f40409dea875"
