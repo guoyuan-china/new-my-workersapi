@@ -3,7 +3,7 @@ compatibility_date = "2026-04-28"
 
 account_id = "eba4912bbad5cffbfbe774362e11ed32"
 
-
+main = "src/index.ts"
 
 [[d1_databases]]
 binding = "DB"

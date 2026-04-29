@@ -24,8 +24,28 @@ app.options('/*', (c) => {
 
 // 2. 实现 CRUD 接口
 
-app.get('/', (c) => c.text('Hello Cloudflare Workers!'))
+// app.get('/user/info', (c) => c.text('Hello Cloudflare Workers!'))
+app.get('/api/user/info', async (c) => {
+	try {
+		const {results} = await c.env.DB.prepare(
+			'SELECT * FROM comments;'
+		).all();
 
+		console.log('🔴 数据库查询结果:', results);
+
+		return c.json({
+			success: true,
+			data: results
+		}, 200)
+	} catch (e) {
+		return c.json({
+			success: false,
+			error: (e as Error).message
+		}, 500)
+	}
+	// const result = {name: '3', age: 44}
+	// return c.json({success: true, name: result}, 200)
+});
 // [C] Create: 创建数据
 app.post('/api/items', async (c) => {
 	const { name } = await c.req.json<{ name: string }>();
